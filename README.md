@@ -2,15 +2,24 @@
 
 # Hi, I’m Harutyun 👋
 
-I’m **Harutyun Garanyan**, a student at **MEPhI**. My goal is to become the best LLM expert in the world and help shape the next generation of language models at a leading AI company.
+I’m **Harutyun Garanyan**, a **MEPhI** student aiming to become the best LLM expert in the world and work at a leading AI company.
 
-In school, I loved math and programming in **C++ and C#**. At university, I got into machine learning through tabular data and worked my way up to gradient boosting with XGBoost and CatBoost. I also completed the **IBM Data Science** courses on Coursera and took part in **Wildberries** hackathons.
+I started with math, C++ and C# in school, then discovered machine learning at university. **Andrej Karpathy** and **Sebastian Raschka** inspired me to dive into LLMs. I’ve also completed **IBM Data Science** courses on Coursera and competed in **Wildberries** hackathons.
 
-Then I got hooked on **LLMs**. How does predicting the next token lead to a model that can write code and explain a proof? **Andrej Karpathy** and **Sebastian Raschka** inspired me to explore that question through math and code. I especially enjoyed reading Raschka’s book on machine learning.
+## What I do
 
-I like digging into the mistakes behind a model’s score. These days I’m especially interested in **LLM evaluation, inference and MLOps**.
+**At work**
 
-**I’m looking for a full-time ML, LLM or MLOps engineering role.** I’m open to remote and on-site work and willing to relocate.
+- Research open-source AI agents, compare their capabilities and present findings to department leadership.
+
+**In my personal ML projects**
+
+- **Evaluate search quality** by comparing LLM rankings with keyword search and examining where relevance improves or drops.
+- **Train predictive models** for classification and forecasting, using time-based validation for forecasts.
+- **Automate retraining** and compare new models against the current version before deployment.
+- **Deploy and monitor APIs** with FastAPI and Kubernetes, trace slow requests and build fallbacks for unavailable models.
+
+**Open to full-time ML, LLM and MLOps roles**, remote or on-site. Happy to relocate.
 
 ## 🛠️ My tech stack
 
