@@ -6,18 +6,11 @@ I’m **Harutyun Garanyan**, a **MEPhI** student aiming to become the best LLM e
 
 I started with math, C++ and C# in school, then discovered machine learning at university. **Andrej Karpathy** and **Sebastian Raschka** inspired me to dive into LLMs. I’ve also completed **IBM Data Science** courses on Coursera and competed in **Wildberries** hackathons.
 
-## What I do
-
-**At work**
-
-- Research open-source AI agents, compare their capabilities and present findings to department leadership.
-
-**In my personal ML projects**
-
-- **Evaluate search quality** by comparing LLM rankings with keyword search and examining where relevance improves or drops.
-- **Train predictive models** for classification and forecasting, using time-based validation for forecasts.
-- **Automate retraining** and compare new models against the current version before deployment.
-- **Deploy and monitor APIs** with FastAPI and Kubernetes, trace slow requests and build fallbacks for unavailable models.
+- Built search pipelines with **PySpark** and **BM25**, then evaluated how reranking with **Qwen** served through **vLLM** affected relevance.
+- Compared open-source **AI agents** and presented my findings to department leadership.
+- Trained classifiers with **scikit-learn** and compared **LightGBM** and **CatBoost** for time series forecasting.
+- Automated retraining with **Airflow**, versioned data with **DVC** and used **MLflow** to compare candidate models before deployment.
+- Deployed **FastAPI** services with **Docker** and **Kubernetes**, monitored performance with **Prometheus** and **Grafana**, and traced LLM requests with **Langfuse**.
 
 **Open to full-time ML, LLM and MLOps roles**, remote or on-site. Happy to relocate.
 
